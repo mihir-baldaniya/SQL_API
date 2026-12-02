@@ -44,10 +44,4 @@ CREATE TABLE student (
 | PUT    | /:student_id  | Update a student      |
 | DELETE | /:student_id  | Delete a student      |
 
-## Sample Request Body (POST / PUT)
 
-{
-  "name": "Rahul",
-  "email": "rahul@gmail.com",
-  "contact": "9876543210"
-}
