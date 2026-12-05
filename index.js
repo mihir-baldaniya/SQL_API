@@ -69,3 +69,5 @@ app.put("/:student_id", (req, resp) => {
     }
   );
 });
+
+// this all api are only for syntax 
